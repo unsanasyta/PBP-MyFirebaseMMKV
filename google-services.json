@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510234811850",
+    "project_id": "myfiremmkv-f3b47",
+    "storage_bucket": "myfiremmkv-f3b47.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510234811850:android:bc8f964ad967e2ea430333",
+        "android_client_info": {
+          "package_name": "com.unsanasyta.myfiremmkv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpJJjHaqxT1gx3elnCpmo1Bx9999ns8eM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
